@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>RUN DEAF SP</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Run Deaf SP - Comunidade de Corrida</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Variáveis de Cores baseadas no Logo */
+        :root {
+            --azul: #007bff;
+            --amarelo: #ffcc00;
+            --laranja: #ff8800;
+            --preto: #1a1a1a;
+            --branco: #ffffff;
+            --cinza-claro: #f4f4f4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--cinza-claro);
+            color: var(--preto);
+            line-height: 1.6;
+        }
+
+        /* Fundo Estilizado com as cores do perfil */
+        .hero-bg {
+            background: linear-gradient(135deg, var(--azul) 25%, var(--laranja) 25%, var(--laranja) 50%, var(--amarelo) 50%, var(--amarelo) 75%, var(--preto) 75%);
+            background-size: 40px 40px;
+            height: 10px;
+            width: 100%;
+        }
+
+        header {
+            background-color: var(--branco);
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 5px solid var(--laranja);
+        }
+
+        .logo-container img {
+            max-width: 250px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .logo-container img:hover {
+            transform: scale(1.05);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: -30px auto 40px;
+            background: var(--branco);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: var(--azul);
+            font-weight: 900;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            border-left: 5px solid var(--amarelo);
+            padding-left: 15px;
+        }
+
+        /* Seção de Regulamento */
+        .rules-box {
+            background-color: var(--preto);
+            color: var(--branco);
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .rules-box h2 {
+            color: var(--amarelo);
+            margin-bottom: 15px;
+        }
+
+        .rules-list {
+            list-style: none;
+        }
+
+        .rules-list li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .rules-list li::before {
+            content: "🏃";
+            margin-right: 10px;
+        }
+
+        /* Botões de Ação */
+        .cta-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn {
+            display: block;
+            text-align: center;
+            padding: 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+        }
+
+        .btn-instagram {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            filter: brightness(1.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            .container {
+                margin: 20px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero-bg"></div>
+
+    <header>
+        <div class="logo-container">
+            <img src="https://i.postimg.cc/QdTYjcGw/IMG-1266.jpg" alt="Run Deaf SP Logo" id="main-logo">
+        </div>
+        <h1>Run Deaf SP</h1>
+        <p>🏃‍♂️ Comunidade Surda de Corrida e Caminhada 🏃‍♀️</p>
+    </header>
+
+    <div class="container">
+        <section class="description">
+            <p>Bem-vindo(a)! Nosso grupo é dedicado exclusivamente para a <strong>comunidade surda</strong> que ama cuidar da saúde física e mental através do esporte.</p>
+            <p>📍 Atuamos em <strong>São Paulo e região do ABC</strong>.</p>
+        </section>
+
+        <section class="rules-box">
+            <h2>Regulamento & Informações</h2>
+            <ul class="rules-list">
+                <li>Postagens exclusivas sobre corrida e caminhada.</li>
+                <li>Foco total na saúde e organização da comunidade.</li>
+                <li>Dúvidas sobre cupons PCD? Nossos ADMs informam no grupo!</li>
+            </ul>
+            <p style="margin-top:15px; font-size: 0.9rem; color: var(--amarelo);">
+                *Se tiver interesse, entre no grupo para que os ADMs possam ajudar e esclarecer suas dúvidas.
+            </p>
+        </section>
+
+        <div class="cta-buttons">
+            <a href="https://chat.whatsapp.com/HwIum22149UEsJiAXe7qdO" target="_blank" class="btn btn-whatsapp">
+                Entrar no Grupo WhatsApp
+            </a>
+            <a href="https://www.instagram.com/runningdeafsp" target="_blank" class="btn btn-instagram">
+                Seguir no Instagram
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Run Deaf SP - Saúde e Inclusão</p>
+    </footer>
+
+    <script>
+        // Pequena interação para saudar o usuário
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log("Página Run Deaf SP carregada com sucesso!");
+            
+            // Efeito suave ao clicar nos botões
+            const buttons = document.querySelectorAll('.btn');
+            buttons.forEach(button => {
+                button.addEventListener('click', () => {
+                    console.log("Usuário redirecionado para: " + button.innerText);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
